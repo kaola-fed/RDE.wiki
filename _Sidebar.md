@@ -7,7 +7,7 @@
     * [Docs Md Extend](https://github.com/kaola-fed/RDE/wiki/runflow)
     * [Docker CheatSheet](https://github.com/kaola-fed/RDE/wiki/docker-cheatsheet)
     * Specification
-        * [Docker WorkDir Specification](https://github.com/kaola-fed/RDE/wiki/docker-workdir-specification)
-        * [Keywords Specification]()
+        * [Docker WorkDir](https://github.com/kaola-fed/RDE/wiki/docker-workdir-specification)
+        * [Keywords]()
 * [Usage](https://github.com/kaola-fed/RDE/wiki)
     * [Tutorial](https://github.com/kaola-fed/RDE/wiki/createflow)
