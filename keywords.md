@@ -1,7 +1,7 @@
 * rde - reconstruct develop env 
 * rdc - rd container
 * rds - rd suite
-* rdo - rd opus 
+* rda - rd application 
 * mapping - map files to another location, with optional merge
 * rdcChain - rd container chain
 * topRdcNode - top rd container node from chain
