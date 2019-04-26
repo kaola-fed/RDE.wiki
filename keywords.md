@@ -1,3 +1,4 @@
+* rde/rdc/rds/rda only represent the corresponding name
 * rde - reconstruct develop env 
 * rdc - rd container
 * rds - rd suite
