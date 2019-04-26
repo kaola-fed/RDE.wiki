@@ -1,11 +1,11 @@
-# copy from image
+### copy from image
 ```bash
 $ docker create -it --name rde-dummy ${imageName} bash
 $ docker cp rde-dummy:/usr/rde/${somePath} ${someLocalPath}
 $ docker rm -fv rde-dummy
 ```
 
-# docker push
+### docker push
 ```bash
 // add multiple tag, remember to add latest each time
 $ docker tag ${imageId} ${remoteContainerName}:${semverTag}
