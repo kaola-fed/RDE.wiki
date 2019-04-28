@@ -13,3 +13,8 @@ $ docker tag ${imageId} ${remoteContainerName}:latest
 
 $ docker push ${remoteContainerName}
 ```
+
+### [docker-compose run](https://docs.docker.com/compose/reference/run/)
+```bash
+$ docker-compose run --rm ${service} ${command}
+```
