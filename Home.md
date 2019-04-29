@@ -1,8 +1,8 @@
 ### Quick Start
-* [安装node](https://nodejs.org)
-* [安装docker](https://docs.docker.com/install/)
-* [安装docker-compose](https://docs.docker.com/compose/install/)
-* 启动docker
+* [install node](https://nodejs.org)
+* [install docker](https://docs.docker.com/install/)
+* [install docker-compose](https://docs.docker.com/compose/install/)
+* start docker
 
 ```bash
 $ docker pull node
