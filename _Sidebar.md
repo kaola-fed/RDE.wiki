@@ -9,5 +9,6 @@
     * Specification
         * [Docker WorkDir](https://github.com/kaola-fed/RDE/wiki/docker-workdir-specification)
         * [Keywords](https://github.com/kaola-fed/RDE/wiki/keywords)
+    * [CheckList](https://github.com/kaola-fed/RDE/wiki/PreRelease-Checklist)
 * [Usage](https://github.com/kaola-fed/RDE/wiki)
     * [Tutorial](https://github.com/kaola-fed/RDE/wiki/createflow)
