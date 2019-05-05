@@ -18,3 +18,6 @@ $ docker push ${remoteContainerName}
 ```bash
 $ docker-compose run --rm ${service} ${command}
 ```
+
+### inspect tool
+https://github.com/wagoodman/dive
