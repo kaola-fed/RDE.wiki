@@ -22,6 +22,6 @@ $ docker-compose run --rm ${service} ${command}
 ### inspect tool
 https://github.com/wagoodman/dive
 ```bash
-dive dive <your-image-tag>
+dive <your-image-tag>
 dive build -t <some-tag> .
 ```
