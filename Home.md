@@ -7,4 +7,7 @@
 ```bash
 $ docker pull node
 $ npm i -g rde
+
+$ rde create
+$ cd dir && rde serve
 ```
