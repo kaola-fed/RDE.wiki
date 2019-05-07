@@ -25,3 +25,9 @@ https://github.com/wagoodman/dive
 dive <your-image-tag>
 dive build -t <some-tag> .
 ```
+
+### inspect image or container
+```bash
+docker run --rm -it --entrypoint=/bin/bash name-of-image
+docker exec -it name-of-container bash
+```
