@@ -31,3 +31,10 @@ dive build -t <some-tag> .
 docker run --rm -it --entrypoint=/bin/bash name-of-image
 docker exec -it name-of-container bash
 ```
+
+### removal
+```
+kill all running containers with $ docker kill $(docker ps -q)
+delete all stopped containers with $ docker rm $(docker ps -a -q)
+delete all images with $ docker rmi $(docker images -q)
+```
