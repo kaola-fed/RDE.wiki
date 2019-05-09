@@ -10,6 +10,7 @@
         * [Docker WorkDir](https://github.com/kaola-fed/RDE/wiki/docker-workdir-specification)
         * [Keywords](https://github.com/kaola-fed/RDE/wiki/keywords)
     * [CheckList](https://github.com/kaola-fed/RDE/wiki/PreRelease-Checklist)
-    * [Enhancement](https://github.com/kaola-fed/RDE/wiki/enhancement)
+    * [Test](https://github.com/kaola-fed/RDE/wiki/test-spec)
+    * [Optimization](https://github.com/kaola-fed/RDE/wiki/enhancement)
 * [Usage](https://github.com/kaola-fed/RDE/wiki)
     * [Tutorial](https://github.com/kaola-fed/RDE/wiki/createflow)
