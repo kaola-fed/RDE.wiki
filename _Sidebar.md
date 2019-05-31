@@ -39,7 +39,7 @@
        * [常见问题](https://github.com/kaola-fed/RDE/wiki/docs/rdc/qa)
     * [应用开发](https://github.com/kaola-fed/RDE/wiki/docs/rda)
        * [快速上手](https://github.com/kaola-fed/RDE/wiki/rda-quickstart)
-       * [开发规范](https://github.com/kaola-fed/RDE/wiki/docs/rda/guideline)
+       * [开发规范](https://github.com/kaola-fed/RDE/wiki/rda-guideline)
        * [文档开发](https://github.com/kaola-fed/RDE/wiki/docs/rdc/mode)
        * [配置说明](https://github.com/kaola-fed/RDE/wiki/docs/rda/config)
        * [常见问题](https://github.com/kaola-fed/RDE/wiki/docs/rda/qa)
