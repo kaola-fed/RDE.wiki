@@ -13,7 +13,7 @@
     * [Test](https://github.com/kaola-fed/RDE/wiki/test-spec)
     * [Optimization](https://github.com/kaola-fed/RDE/wiki/enhancement)
 * [Docs](https://github.com/kaola-fed/RDE/wiki/docs)
-    * [About](https://github.com/kaola-fed/RDE/wiki/docs/about)
+    * [About](https://github.com/kaola-fed/RDE/wiki/about)
     * [QuickStart](https://github.com/kaola-fed/RDE/wiki/docs/quickstart)
     * Changelog
     * [RDE-cli](https://github.com/kaola-fed/RDE/wiki/docs/cli)
