@@ -16,18 +16,18 @@
     * [About](https://github.com/kaola-fed/RDE/wiki/about)
     * [QuickStart](https://github.com/kaola-fed/RDE/wiki/rda-quickstart)
     * Changelog
-    * [RDE-cli](https://github.com/kaola-fed/RDE/wiki/docs/cli)
-       * [创建工程](https://github.com/kaola-fed/RDE/wiki/docs/create)
+    * [RDE-cli](https://github.com/kaola-fed/RDE/wiki/cli-readme)
+       * [创建工程](https://github.com/kaola-fed/RDE/wiki/cli-readme)
          * create
          * sync
-       * [开发运行](https://github.com/kaola-fed/RDE/wiki/docs/dev)
+       * [开发运行](https://github.com/kaola-fed/RDE/wiki/cli-readme)
          * build
          * serve
          * lint
          * run
-       * [容器发布](https://github.com/kaola-fed/RDE/wiki/docs/publish)
+       * [容器发布](https://github.com/kaola-fed/RDE/wiki/cli-readme)
          * publish
-       * [其他](https://github.com/kaola-fed/RDE/wiki/docs/other)
+       * [其他](https://github.com/kaola-fed/RDE/wiki/cli-readme)
          * clean
     * [容器开发](https://github.com/kaola-fed/RDE/wiki/docs/rdc)
        * [快速上手](https://github.com/kaola-fed/RDE/wiki/docs/rdc/quickstart)
