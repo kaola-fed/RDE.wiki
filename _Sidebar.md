@@ -14,7 +14,7 @@
     * [Optimization](https://github.com/kaola-fed/RDE/wiki/enhancement)
 * [Docs](https://github.com/kaola-fed/RDE/wiki/docs)
     * [About](https://github.com/kaola-fed/RDE/wiki/about)
-    * [QuickStart](https://github.com/kaola-fed/RDE/wiki/docs/quickstart)
+    * [QuickStart](https://github.com/kaola-fed/RDE/wiki/rda-quickstart)
     * Changelog
     * [RDE-cli](https://github.com/kaola-fed/RDE/wiki/docs/cli)
        * [创建工程](https://github.com/kaola-fed/RDE/wiki/docs/create)
@@ -38,7 +38,7 @@
        * [配置说明](https://github.com/kaola-fed/RDE/wiki/docs/rdc/config)
        * [常见问题](https://github.com/kaola-fed/RDE/wiki/docs/rdc/qa)
     * [应用开发](https://github.com/kaola-fed/RDE/wiki/docs/rda)
-       * [快速上手](https://github.com/kaola-fed/RDE/wiki/docs/rda/quickstart)
+       * [快速上手](https://github.com/kaola-fed/RDE/wiki/rda-quickstart)
        * [开发规范](https://github.com/kaola-fed/RDE/wiki/docs/rda/guideline)
        * [文档开发](https://github.com/kaola-fed/RDE/wiki/docs/rdc/mode)
        * [配置说明](https://github.com/kaola-fed/RDE/wiki/docs/rda/config)
