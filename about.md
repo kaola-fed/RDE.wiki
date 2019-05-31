@@ -29,7 +29,7 @@ RDE诞生的背景是，我们发现前端工程目前存在以下问题：
 
 * 业务应用：业务生产的工程
 
-RDE充当着连接各部分的角色，提供方案，让这3部分的开发变得更简单；实现细节可以关注[wiki](https://github.com/kaola-fed/RDE/wiki)
+RDE充当着连接各部分的角色，提供方案，让这3部分的开发变得更简单；实现细节可以关注[wiki](https://github.com/kaola-fed/RDE/wiki)，整体思路很简单，将工程拆分为一个app目录、一个template目录，app目录放业务，template目录放基础设施，app目录放在业务的git工程中，template目录发布在docker hub容器里，本地运行时，将二者在docker中进行聚合，然后运行；
 
 ### 核心功能CASE
 
