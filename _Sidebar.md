@@ -12,5 +12,23 @@
     * [CheckList](https://github.com/kaola-fed/RDE/wiki/PreRelease-Checklist)
     * [Test](https://github.com/kaola-fed/RDE/wiki/test-spec)
     * [Optimization](https://github.com/kaola-fed/RDE/wiki/enhancement)
-* [Usage](https://github.com/kaola-fed/RDE/wiki)
-    * [Tutorial](https://github.com/kaola-fed/RDE/wiki/createflow)
+* [Docs](https://github.com/kaola-fed/RDE/wiki/docs)
+    * [About](https://github.com/kaola-fed/RDE/wiki/docs/about)
+    * [QuickStart](https://github.com/kaola-fed/RDE/wiki/docs/quickstart)
+    * Changelog
+    * [RDE-cli](https://github.com/kaola-fed/RDE/wiki/docs/cli)
+       * [创建工程](https://github.com/kaola-fed/RDE/wiki/docs/create)
+         * create
+         * sync
+       * [开发运行](https://github.com/kaola-fed/RDE/wiki/docs/dev)
+         * build
+         * serve
+         * lint
+         * run
+       * [容器发布](https://github.com/kaola-fed/RDE/wiki/docs/publish)
+         * publish
+       * [其他](https://github.com/kaola-fed/RDE/wiki/docs/other)
+         * clean
+    * [容器开发](https://github.com/kaola-fed/RDE/wiki/docs/rdc)
+       * [开发规范]()
+    * [应用开发](https://github.com/kaola-fed/RDE/wiki/docs/rda)
