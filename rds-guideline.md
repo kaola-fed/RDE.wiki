@@ -1,6 +1,5 @@
-* rds只有一个app目录，用于放置套件源码
-* rds的app目录中有一个package.json文件，用于添加项目中所需要的依赖（添加时请确保继承的rdc中未引用对应的依赖）。
-* 每次继承的rdc有更新时，都需要运行rde sync同步rdc镜像，确保继承的rdc镜像是最新的版本。
-* 开发rds时可先阅读其继承的rdc源码，rdc中已定义的诸如typings、styles这类基础配置需要避免重复配置。
-* app中可定义一个typings目录用于存放开发中需要使用的types。
-* 由于rds的定位是套件，所以可能存在很多后置依赖，请确保其稳定性和可用性。
+* rds可用于集成项目中公用组件、mixin、directive、filter以及公用方法。
+* rds开发完成后会以npm包的形式发布
+* rds需要提供install方法，用于在应用中使用的时候注册。
+* rda在引用rds时需要通过在rda.config.js中配置suites选项的形式，添加rds的包名以达到引用的效果。
+* 配置的suites选项，rdc会在合适的时机生成相应的引用代码到rdc的main.js中，项目中不需要额外的配置
