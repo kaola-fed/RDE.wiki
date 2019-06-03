@@ -32,7 +32,7 @@
     * [容器开发](https://github.com/kaola-fed/RDE/wiki/docs/rdc)
        * [快速上手](https://github.com/kaola-fed/RDE/wiki/docs/rdc/quickstart)
        * [开发规范](https://github.com/kaola-fed/RDE/wiki/docs/rdc/guideline)
-       * [模式选择](https://github.com/kaola-fed/RDE/wiki/docs/rdc/mode)
+       * [模式选择](https://github.com/kaola-fed/RDE/wiki/docs-rdc-mode)
        * [开发流程](https://github.com/kaola-fed/RDE/wiki/docs/rdc/mode)
        * [文档开发](https://github.com/kaola-fed/RDE/wiki/docs/rdc/mode)
        * [配置说明](https://github.com/kaola-fed/RDE/wiki/docs-rdc-config)
