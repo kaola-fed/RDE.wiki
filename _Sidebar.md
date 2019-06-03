@@ -35,7 +35,7 @@
        * [模式选择](https://github.com/kaola-fed/RDE/wiki/docs/rdc/mode)
        * [开发流程](https://github.com/kaola-fed/RDE/wiki/docs/rdc/mode)
        * [文档开发](https://github.com/kaola-fed/RDE/wiki/docs/rdc/mode)
-       * [配置说明](https://github.com/kaola-fed/RDE/wiki/docs/rdc/config)
+       * [配置说明](https://github.com/kaola-fed/RDE/wiki/docs-rdc-config)
        * [常见问题](https://github.com/kaola-fed/RDE/wiki/docs/rdc/qa)
     * [应用开发](https://github.com/kaola-fed/RDE/wiki/docs/rda)
        * [快速上手](https://github.com/kaola-fed/RDE/wiki/rda-quickstart)
