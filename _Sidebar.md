@@ -44,3 +44,4 @@
        * [配置说明](https://github.com/kaola-fed/RDE/wiki/docs/rda/config)
        * [常见问题](https://github.com/kaola-fed/RDE/wiki/docs/rda/qa)
     * [套件开发](https://github.com/kaola-fed/RDE/wiki/docs/rds)
+       * [开发规范](https://github.com/kaola-fed/RDE/wiki/rds-guideline)
