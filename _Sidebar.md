@@ -12,6 +12,7 @@
     * [CheckList](https://github.com/kaola-fed/RDE/wiki/PreRelease-Checklist)
     * [Test](https://github.com/kaola-fed/RDE/wiki/test-spec)
     * [Optimization](https://github.com/kaola-fed/RDE/wiki/enhancement)
+    * [Tools](https://github.com/kaola-fed/RDE/wiki/tools)
 * [Docs](https://github.com/kaola-fed/RDE/wiki/docs)
     * [About](https://github.com/kaola-fed/RDE/wiki/about)
     * [QuickStart](https://github.com/kaola-fed/RDE/wiki/rda-quickstart)
